@@ -1,0 +1,315 @@
+Command: C:\Users\jmyyr\.espressif\python_env\idf6.2_py3.14_env\Scripts\python.exe C:\Users\jmyyr\esp\esp-idf\tools/idf_monitor.py -p COM4 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\Users\jmyyr\esp\csi_transmitter\build\csi_transmitter.elf C:\Users\jmyyr\esp\csi_transmitter\build\bootloader\bootloader.elf --force-color -m 'C:\Users\jmyyr\.espressif\python_env\idf6.2_py3.14_env\Scripts\python.exe' 'C:\Users\jmyyr\esp\esp-idf\tools\idf.py' '-p' 'COM4'
+)�H�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6292
+load:0x40078000,len:15684
+load:0x40080400,len:3904
+entry 0x4008061c
+[0;32mI (27) boot: ESP-IDF v6.1-dev-5769-gfb14a3e7f4 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Jun 23 2026 21:02:38[0m
+[0;32mI (28) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1a02ch (106540) map[0m
+[0;32mI (127) esp_image: segment 1: paddr=0002a054 vaddr=3ffb0000 size=04658h ( 18008) load[0m
+[0;32mI (135) esp_image: segment 2: paddr=0002e6b4 vaddr=40080000 size=01964h (  6500) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=86c78h (552056) map[0m
+[0;32mI (344) esp_image: segment 4: paddr=000b6ca0 vaddr=40081964 size=138d4h ( 80084) load[0m
+[0;32mI (378) esp_image: segment 5: paddr=000ca57c vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (389) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (389) boot: Disabling RNG early entropy source...[0m
+[0;32mI (400) cpu_start: Multicore app[0m
+[0;32mI (408) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (408) cpu_start: Pro cpu start user code[0m
+[0;32mI (408) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (410) app_init: Application information:[0m
+[0;32mI (414) app_init: Project name:     csi_receiver[0m
+[0;32mI (418) app_init: App version:      1[0m
+[0;32mI (422) app_init: Compile time:     Jun 23 2026 21:02:41[0m
+[0;32mI (427) app_init: ELF file SHA256:  ca7ead0be...[0m
+[0;32mI (431) app_init: ESP-IDF:          v6.1-dev-5769-gfb14a3e7f4[0m
+[0;32mI (436) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (440) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (444) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (448) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (455) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (459) heap_init: At 3FFB9118 len 00026EE8 (155 KiB): DRAM[0m
+[0;32mI (465) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (470) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (476) heap_init: At 40095238 len 0000ADC8 (43 KiB): IRAM[0m
+[0;33mW (482) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (494) spi_flash: detected chip: generic[0m
+[0;32mI (497) spi_flash: flash io: dio[0m
+[0;33mW (500) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (514) main_task: Started on CPU0[0m
+[0;32mI (514) main_task: Calling app_main()[0m
+[0;32mI (544) CSI_RX: Initializing netif...[0m
+[0;32mI (544) CSI_RX: Initializing WiFi...[0m
+[0;32mI (554) wifi:wifi driver task: 3ffc73bc, prio:23, stack:6656, core=0[0m
+[0;32mI (564) wifi:wifi firmware version: c6e589d[0m
+[0;32mI (564) wifi:wifi certification version: v7.0[0m
+[0;32mI (564) wifi:config NVS flash: enabled[0m
+[0;32mI (564) wifi:config nano formatting: disabled[0m
+[0;32mI (564) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (574) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (574) wifi:Init management short buffer num: 32[0m
+[0;32mI (584) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (584) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (594) wifi:Init static rx buffer num: 10[0m
+[0;32mI (594) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (594) wifi_init: rx ba win: 6[0m
+[0;32mI (604) wifi_init: accept mbox: 6[0m
+[0;32mI (604) wifi_init: tcpip mbox: 32[0m
+[0;32mI (604) wifi_init: udp mbox: 6[0m
+[0;32mI (604) wifi_init: tcp mbox: 6[0m
+[0;32mI (614) wifi_init: tcp tx win: 5760[0m
+[0;32mI (614) wifi_init: tcp rx win: 5760[0m
+[0;32mI (614) wifi_init: tcp mss: 1440[0m
+[0;32mI (624) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (624) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (634) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (634) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (714) wifi:mode : sta (30:c9:22:13:09:e8)[0m
+[0;32mI (714) wifi:enable tsf[0m
+[0;32mI (714) CSI_RX: Configuring CSI...[0m
+[0;32mI (724) CSI_RX: CSI receiver ready, associating to CSI_TX...[0m
+[0;32mI (724) CSI_RX: === CSI RECEIVER RUNNING ===[0m
+[0;32mI (724) main_task: Returned from app_main()[0m
+[0;32mI (804) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (804) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (814) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (844) wifi:Association refused temporarily time 1500, comeback time 1600 (TUs)[0m
+[0;32mI (2484) wifi:state: assoc -> assoc (0x0)[0m
+[0;32mI (3484) wifi:state: assoc -> init (0x400)[0m
+[0;33mW (3494) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (5864) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (6874) wifi:state: auth -> init (0x200)[0m
+[0;33mW (6884) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (9244) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (10254) wifi:state: auth -> init (0x200)[0m
+[0;33mW (10264) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (12624) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (13634) wifi:state: auth -> init (0x200)[0m
+[0;33mW (13644) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (15994) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (17014) wifi:state: auth -> init (0x200)[0m
+[0;33mW (17024) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (19374) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (19384) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (20384) wifi:state: assoc -> init (0x400)[0m
+[0;33mW (20394) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (22814) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (25224) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (27644) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (27744) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (28754) wifi:state: auth -> init (0x200)[0m
+[0;33mW (28764) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (31064) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (31074) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (31124) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (34214) wifi:connected with CSI_TX, aid = 1, channel 6, BW20, bssid = 68:09:47:5c:a7:81[0m
+[0;32mI (34214) wifi:security: WPA2-PSK, phy: bgn, rssi: -94, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (34224) wifi:pm start, type: 1[0m
+
+[0;32mI (34224) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (34234) CSI_RX: Connected to AP, CSI should start flowing.[0m
+[0;32mI (34294) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+B�
+��)1��Tk��5��`��*� (�*" �B �	#�(/��T�u !P(S �(PF���*5���4����*R��е-`Zu��d�J�ʪ-��s!B]�y!�5��%��Z��I�!+Y��{���� ����T@b#9�+RM��ao�������TW�H;Q0Pl��yH��\p��Rꋕ�      : DIO
+[0;32mI (40) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (80) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1a02ch (106540) map[0m
+[0;32mI (127) esp_image: segment 1: paddr=0002a054 vaddr=3ffb0000 size=04658h ( 18008) load[0m
+[0;32mI (135) esp_image: segment 2: paddr=0002e6b4 vaddr=40080000 size=01964h (  6500) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=86c78h (552056) map[0m
+[0;32mI (344) esp_image: segment 4: paddr=000b6ca0 vaddr=40081964 size=138d4h ( 80084) load[0m
+[0;32mI (378) esp_image: segment 5: paddr=000ca57c vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (389) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (389) boot: Disabling RNG early entropy source...[0m
+[0;32mI (400) cpu_start: Multicore app[0m
+[0;32mI (408) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (408) cpu_start: Pro cpu start user code[0m
+[0;32mI (408) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (410) app_init: Application information:[0m
+[0;32mI (414) app_init: Project name:     csi_receiver[0m
+[0;32mI (418) app_init: App version:      1[0m
+[0;32mI (422) app_init: Compile time:     Jun 23 2026 21:02:41[0m
+[0;32mI (427) app_init: ELF file SHA256:  ca7ead0be...[0m
+[0;32mI (431) app_init: ESP-IDF:          v6.1-dev-5769-gfb14a3e7f4[0m
+[0;32mI (436) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (440) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (444) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (448) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (455) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (459) heap_init: At 3FFB9118 len 00026EE8 (155 KiB): DRAM[0m
+[0;32mI (465) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (470) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (476) heap_init: At 40095238 len 0000ADC8 (43 KiB): IRAM[0m
+[0;33mW (482) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig[0m
+[0;32mI (494) spi_flash: detected chip: generic[0m
+[0;32mI (497) spi_flash: flash io: dio[0m
+[0;33mW (500) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (514) main_task: Started on CPU0[0m
+[0;32mI (514) main_task: Calling app_main()[0m
+[0;32mI (544) CSI_RX: Initializing netif...[0m
+[0;32mI (544) CSI_RX: Initializing WiFi...[0m
+[0;32mI (554) wifi:wifi driver task: 3ffc73bc, prio:23, stack:6656, core=0[0m
+[0;32mI (564) wifi:wifi firmware version: c6e589d[0m
+[0;32mI (564) wifi:wifi certification version: v7.0[0m
+[0;32mI (564) wifi:config NVS flash: enabled[0m
+[0;32mI (564) wifi:config nano formatting: disabled[0m
+[0;32mI (564) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (574) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (574) wifi:Init management short buffer num: 32[0m
+[0;32mI (584) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (584) wifi:Init static rx buffer size: 2212[0m
+[0;32mI (594) wifi:Init static rx buffer num: 10[0m
+[0;32mI (594) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (594) wifi_init: rx ba win: 6[0m
+[0;32mI (604) wifi_init: accept mbox: 6[0m
+[0;32mI (604) wifi_init: tcpip mbox: 32[0m
+[0;32mI (604) wifi_init: udp mbox: 6[0m
+[0;32mI (604) wifi_init: tcp mbox: 6[0m
+[0;32mI (614) wifi_init: tcp tx win: 5760[0m
+[0;32mI (614) wifi_init: tcp rx win: 5760[0m
+[0;32mI (614) wifi_init: tcp mss: 1440[0m
+[0;32mI (624) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (624) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (634) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (634) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (714) wifi:mode : sta (30:c9:22:13:09:e8)[0m
+[0;32mI (714) wifi:enable tsf[0m
+[0;32mI (714) CSI_RX: Configuring CSI...[0m
+[0;32mI (724) CSI_RX: CSI receiver ready, associating to CSI_TX...[0m
+[0;32mI (724) CSI_RX: === CSI RECEIVER RUNNING ===[0m
+[0;32mI (724) main_task: Returned from app_main()[0m
+[0;32mI (734) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (734) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1754) wifi:state: auth -> init (0x200)[0m
+[0;33mW (1764) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (4154) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (5164) wifi:state: auth -> init (0x200)[0m
+[0;33mW (5174) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (7534) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (8544) wifi:state: auth -> init (0x200)[0m
+[0;33mW (8554) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (10914) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (11924) wifi:state: auth -> init (0x200)[0m
+[0;33mW (11934) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (14294) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (15304) wifi:state: auth -> init (0x200)[0m
+[0;33mW (15314) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (17674) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (18684) wifi:state: auth -> init (0x200)[0m
+[0;33mW (18694) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (21104) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (23524) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (25944) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (26024) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (27034) wifi:state: auth -> init (0x200)[0m
+[0;33mW (27044) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (29454) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (31874) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (34294) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (34324) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (35334) wifi:state: auth -> init (0x200)[0m
+[0;33mW (35344) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (37744) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (38754) wifi:state: auth -> init (0x200)[0m
+[0;33mW (38764) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (41174) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (41284) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (42294) wifi:state: auth -> init (0x200)[0m
+[0;33mW (42304) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (44714) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (44764) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (45774) wifi:state: auth -> init (0x200)[0m
+[0;33mW (45784) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (48184) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (49194) wifi:state: auth -> init (0x200)[0m
+[0;33mW (49204) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (51614) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (51724) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (52734) wifi:state: auth -> init (0x200)[0m
+[0;33mW (52744) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (55044) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (56054) wifi:state: auth -> init (0x200)[0m
+[0;33mW (56064) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (58474) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (58584) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (59604) wifi:state: auth -> init (0x200)[0m
+[0;33mW (59614) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (62004) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (63024) wifi:state: auth -> init (0x200)[0m
+[0;33mW (63034) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (65384) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (66394) wifi:state: auth -> init (0x200)[0m
+[0;33mW (66404) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (68824) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (68924) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (69944) wifi:state: auth -> init (0x200)[0m
+[0;33mW (69954) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (72344) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (73364) wifi:state: auth -> init (0x200)[0m
+[0;33mW (73374) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (75794) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (75894) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (76904) wifi:state: auth -> init (0x200)[0m
+[0;33mW (76914) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (79324) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;33mW (81744) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (81834) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (82844) wifi:state: auth -> init (0x200)[0m
+[0;33mW (82854) CSI_RX: Disconnected from AP, reconnecting...[0m
+[0;32mI (85254) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (85264) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (85274) wifi:Association refused temporarily time 1500, comeback time 1600 (TUs)[0m
+[0;32mI (86914) wifi:state: assoc -> assoc (0x0)[0m
+[0;32mI (86944) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (87054) wifi:connected with CSI_TX, aid = 1, channel 6, BW20, bssid = 68:09:47:5c:a7:81[0m
+[0;32mI (87054) wifi:security: WPA2-PSK, phy: bgn, rssi: -94, cipher(pairwise:0x3, group:0x3), pmf:1[0m
+[0;32mI (87064) wifi:pm start, type: 1[0m
+
+[0;32mI (87064) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (87074) CSI_RX: Connected to AP, CSI should start flowing.[0m
+[0;32mI (87254) wifi:AP's beacon interval = 102400 us, DTIM period = 1[0m
+[0;32mI (88194) esp_netif_handlers: sta ip: 192.168.4.2, mask: 255.255.255.0, gw: 192.168.4.1[0m
+[0;32mI (90324) CSI_RX: seq=0 | queue=0/64 | dropped=0 | heap=197364[0m
+CSI_DATA,0,68:09:47:5c:a7:81,-92,-96,128,[-61,48,12,0,0,0,-1,0,-1,-1,-1,0,-1,1,1,3,-1,4,-4,2,-2,-1,1,-3,3,-4,2,-1,0,3,-1,1,-1,0,-1,1,1,2,1,1,0,1,0,1,1,0,2,-1,1,-1,-1,-2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-2,2,-4,2,-2,1,0,0,0,1,-2,1,-2,3,1,3,2,-1,0,-2,-1,2,0,2,1,0,0,-1,-3,-1,-2,2,0,3,-3,-4,-20,-11,-33,-5,-19,3,-4,3,-1,0,2,-2,6,-1,5,-1,0]
+CSI_DATA,1,68:09:47:5c:a7:81,-93,-96,128,[-61,48,12,0,4,-8,2,-4,-2,1,0,1,4,-1,2,0,-2,2,-3,2,-5,2,-8,5,-6,5,-5,2,-5,1,-2,0,1,-1,1,-1,1,1,1,1,-1,0,-1,0,-1,1,-1,0,-1,-1,-2,-1,-2,-2,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0,-1,-1,-3,-1,-2,0,-1,-1,-1,-3,0,-3,-1,-1,-2,-1,-1,-1,0,1,-3,3,-5,3,-4,2,-3,0,-3,2,-1,2,0,1,-1,1,-4,1,-3,-1,-1,-2,1,-2,0,-2,-3,0,-5]
+CSI_DATA,2,68:09:47:5c:a7:81,-93,-96,128,[-61,48,12,0,4,-1,4,-1,2,-2,2,-3,-1,-1,-3,1,0,-2,1,-1,-1,1,-1,1,0,1,0,0,0,0,0,1,1,1,1,-2,0,-3,-1,-2,-2,-2,0,-3,1,-2,1,-3,1,-2,0,-1,-1,0,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,-1,-3,0,-2,2,-1,3,-1,1,-2,-1,-2,0,-1,3,1,2,1,0,2,-2,2,-2,0,-1,1,-5,0,-7,-1,-4,0,-1,-1,-1,-3,-1,-4,-3,-2,-1,-1,1,0,-1,-1,-1,-1,-1,2,0,5,2]
+CSI_DATA,3,68:09:47:5c:a7:81,-90,-96,128,[-61,48,12,0,-1,2,0,2,1,1,2,-1,-1,-2,-5,-4,-5,-4,0,0,1,2,1,1,2,2,0,2,-3,0,-3,-1,-1,1,0,1,-1,1,-1,2,0,1,0,-1,-1,-1,-1,-1,0,2,-1,3,-5,0,-2,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,-1,-1,-3,-1,0,-1,0,-2,-2,-3,-2,-3,-1,-2,-1,0,-1,1,-2,0,-2,-1,1,-2,1,-3,-1,-3,0,-3,1,0,1,4,0,5,0,3,0,-1,0,-3,0,-3,2,-2,1,-1,-1,0,0,-1,4]
+CSI_DATA,4,68:09:47:5c:a7:81,-92,-96,128,[-61,48,12,0,3,0,1,0,0,0,1,1,0,1,-8,2,-14,3,-9,-3,-4,-5,-4,0,-4,0,-3,-4,-1,-2,-1,-1,-3,-1,-4,1,-4,0,-3,-1,0,-2,3,-4,3,-4,2,-2,1,-1,0,0,-1,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,-1,-1,-2,-2,0,-2,-1,-2,-3,-3,-1,-3,0,-1,0,0,-1,-1,1,0,3,1,3,2,1,1,-1,-2,0,-5,1,-5,0,-3,-2,-1,-2,0,3,-1,4,-2,1,0,-1,0,-1,0,5,4,12,11]
+CSI_DATA,5,68:09:47:5c:a7:81,-91,-96,128,[-61,48,12,0,-5,2,-7,0,-3,-2,2,-3,3,-2,-4,1,-10,2,-7,3,-4,4,-4,4,-3,2,-1,1,1,1,0,2,0,0,1,-1,1,0,1,1,-1,0,-3,0,-1,1,1,1,0,-1,-2,-3,-2,-2,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,-1,-1,-4,1,-3,-1,-4,-2,-5,-2,-3,-3,-1,-3,0,-2,0,-1,-1,-2,-3,-2,-3,-2,-2,-2,-1,-3,-1,-5,-3,-5,-4,-2,-3,-1,-4,-3,-5,-2,-1,0,1,2,0,2,-1,0,0,3,1,7,-2]
+CSI_DATA,6,68:09:47:5c:a7:81,-94,-96,128,[-61,48,12,0,-1,-5,0,-2,0,-2,0,-6,0,-6,1,-5,9,-7,13,-6,6,-4,0,0,1,3,2,1,0,0,-1,3,-1,3,0,1,-1,-1,-2,-2,-4,0,-3,0,-1,-1,-1,0,-1,1,-1,0,-1,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0,0,1,-1,1,0,0,0,-1,-1,-2,-1,-3,0,-4,0,-3,-1,-1,-1,0,-2,1,-1,0,0,-1,-1,-1,-2,-2,-2,-2,-3,-1,-4,-2,-4,-1,-2,2,0,3,-1,0,0,-3,1,-4,3]
+CSI_DATA,7,68:09:47:5c:a7:81,-91,-96,128,[-61,48,12,0,1,0,-1,0,0,-1,4,-1,3,1,6,4,11,6,5,2,-2,-2,-3,-2,-2,-2,-1,-1,-1,2,0,2,1,-1,0,-2,0,-1,-1,-1,-1,0,0,1,0,1,0,0,1,0,1,0,1,-2,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,0,0,2,-1,2,0,1,-1,0,-1,0,-4,1,-6,-1,-6,-1,-3,1,-1,-2,0,-4,1,-2,4,1,3,3,-3,3,-4,3,-2,1,1,-2,4,-3,2,-1,0,2,2,2,4,0,1,2,2,6,5]
+CSI_DATA,8,68:09:47:5c:a7:81,-94,-96,128,[-61,48,12,0,-4,0,-4,0,1,-1,4,0,3,1,10,-3,18,-7,12,-5,1,-6,-3,-3,0,2,3,2,1,1,0,2,2,3,1,1,-3,-2,-3,-3,-1,-1,1,1,-1,2,-1,3,0,1,1,-1,0,-2,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,-1,0,-3,1,-3,2,-1,1,-1,-1,-2,-2,-2,-2,0,-2,1,-1,-1,0,-2,0,-1,0,0,-1,-1,-1,-2,-1,-1,-2,-2,-2,-5,-2,-4,-3,-1,-4,1,-1,1,0,0,1,-1,4,-1,4,2,3,3]
+CSI_DATA,9,68:09:47:5c:a7:81,-92,-96,128,[-61,48,12,0,2,-2,1,-2,-1,-1,0,0,2,-3,-7,-6,-17,-5,-11,-3,-3,2,-3,5,0,3,3,1,3,-2,3,-2,3,-2,0,-1,-2,-1,-1,-2,-2,0,-4,0,-3,0,-2,2,-1,2,-3,1,-5,0,-2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,-1,-2,-1,-2,-3,-1,-3,-1,0,-1,2,-1,1,-2,0,-2,0,1,-2,3,-4,3,-1,0,-1,-3,-2,-1,-2,1,0,1,0,1,0,-1,1,-3,1,-5,-1,-5,1,-3,1,-2,0,0,1,4,1,7,-5]
+CSI_DATA,10,68:09:47:5c:a7:81,-92,-96,128,[-61,48,12,0,0,-3,-1,-2,-3,0,0,3,0,4,-4,5,-2,2,0,-4,-1,-3,0,0,-1,-1,-1,-3,2,-2,1,0,-1,0,-2,-1,-1,-1,1,-1,2,-1,1,2,1,3,2,1,2,-1,-1,0,-2,1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,2,-3,0,-2,0,-1,0,-1,-2,0,-2,0,-4,0,-6,0,-5,0,-4,-1,-4,-2,0,-2,4,-1,6,-1,4,-1,0,-1,0,-4,1,-3,1,-1,1,-2,2,-3,4,-1,5,2,3,4,1,3,-1,-4]
+CSI_DATA,11,68:09:47:5c:a7:81,-93,-96,128,[-61,48,12,0,-3,-2,-3,-3,0,-1,2,0,1,0,3,-3,11,-12,10,-11,3,1,0,4,0,0,2,-2,3,-2,1,-3,0,-3,2,-2,2,0,0,2,-1,1,-3,-1,-3,-2,0,-2,0,-3,0,-2,2,-1,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,-1,3,0,2,0,0,-2,-1,0,0,4,0,2,-1,-1,-1,0,0,1,0,-1,1,-2,0,0,0,1,1,0,2,-2,0,-2,0,-2,1,-1,1,-3,0,-6,-2,-5,-1,-2,0,0,2,2,7]
+CSI_DATA,12,68:09:47:5c:a7:81,-91,-96,128,[-61,48,12,0,2,1,1,2,0,2,1,0,2,-2,2,-1,-2,1,-4,-4,5,-12,12,-18,6,-10,2,-1,2,0,0,-1,-2,-2,-1,-1,1,0,1,-2,-2,-4,-3,-2,-2,0,-3,-1,-4,-2,-4,-1,-3,-1,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,-1,0,-2,0,-1,-1,0,-1,0,-2,0,-4,-1,-3,0,-3,-1,-3,-1,-2,-2,-3,-2,-4,1,-3,1,-1,-1,-1,0,-1,1,2,1,3,0,0,-2,-1,-3,-1,-3,-1,-2,-2,1,-4,2,-2,-1,-2,-4]
+CSI_DATA,13,68:09:47:5c:a7:81,-90,-96,128,[-61,48,12,0,0,-1,-2,1,0,-1,1,-5,-2,-5,-2,2,3,14,2,12,-3,0,-4,-4,-3,-2,-1,-2,1,-2,1,-1,2,-2,2,-1,0,0,1,-2,0,-4,0,-3,0,0,0,1,1,0,0,0,-1,2,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,-1,-1,-1,0,0,0,0,0,-2,0,-1,0,-1,-1,-1,0,-1,1,-2,2,-2,2,1,2,2,1,-2,-2,-4,-2,-4,0,-3,1,-3,0,-2,-1,-2,0,-1,1,0,-1,-1,-4,-3,-1,-7,0,-12,-7]
+CSI_DATA,14,68:09:47:5c:a7:81,-92,-96,128,[-61,48,12,0,-1,2,0,0,1,0,3,1,1,2,-5,3,-10,6,-7,3,-1,-1,0,-1,-3,-1,-2,0,0,1,-3,2,-3,3,0,1,1,-1,1,0,0,2,-1,0,-2,-3,0,-4,1,-4,1,-2,1,-2,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,5,2,4,3,1,2,0,0,1,-1,0,0,0,2,1,1,2,0,3,0,3,-1,2,0,1,2,-1,2,-2,2,-1,3,2,1,3,0,0,0,-2,-2,-1,-4,-1,-4,-2,-5,-2,-6,0,-6,1]
+CSI_DATA,15,68:09:47:5c:a7:81,-92,-96,128,[-61,48,12,0,1,-2,-1,-2,-2,-3,1,-2,4,1,-1,9,-6,12,-6,6,-4,2,0,0,2,-3,1,-3,1,-2,1,-1,-1,0,-2,-1,0,-3,2,-2,3,1,2,2,0,1,-1,-1,0,0,1,0,1,-2,0,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2,0,3,0,2,0,0,-1,-1,-2,-1,-3,0,-1,1,2,0,1,0,0,0,-2,-2,-3,-3,0,-2,1,-3,-1,-3,-1,-1,1,0,-3,-2,-7,-1,-4,0,0,0,1,-2,0,-5,2,-7,6,-7]
+CSI_DATA,16,68:09:47:5c:a7:81,-92,-96,128,[-61,48,12,0,0,-2,2,-3,0,-3,0,-5,3,-2,8,9,12,17,6,10,-1,1,-2,0,-2,1,-3,1,-5,1,-5,0,-2,-1,-1,-1,-1,1,-1,1,-3,0,-2,-1,0,0,0,0,0,0,1,0,-2,-2,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-1,0,-2,0,0,-1,2,-2,4,-2,3,-1,0,-1,-1,-3,0,-5,0,-4,-1,-2,-2,-1,-3,1,-2,3,-1,-1,1,-4,4,-1,4,-2,1,-4,1,-3,1,-4,-2,-5,-1,-2,0,-2,0,-1,1,0,2,-1]
+CSI_DATA,17,68:09:47:5c:a7:81,-93,-96,128,[-61,48,12,0,-2,-3,-1,-4,-2,-4,-3,-3,2,-1,8,1,11,2,4,1,-1,0,0,-1,1,0,0,1,-1,0,3,-1,4,-3,0,-1,0,1,1,0,2,0,1,0,1,1,1,1,0,0,0,-1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,-1,2,-2,0,-3,-2,-4,0,-2,0,-1,-3,-1,-5,-2,-4,-1,-2,2,-1,2,-3,1,-3,2,-3,0,-3,-1,-4,0,-3,2,-1,4,0,2,0,-2,0,-2,-1,-2,-1,-1,0,0,3,-1,5]
+CSI_DATA,18,68:09:47:5c:a7:81,-91,-96,128,[-61,48,12,0,-3,-4,1,-3,4,-1,2,-1,-1,-2,1,-11,3,-14,0,-6,-1,1,0,1,2,4,2,7,2,4,0,0,-4,-1,-4,-1,-2,-1,-1,0,-1,1,0,0,0,-2,-1,-2,-1,-1,0,0,-1,-1,-1,-1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-2,1,-5,0,-4,1,-2,0,-1,-2,-2,-1,-2,-1,0,-3,0,-4,-1,-3,-1,-3,0,-3,0,-2,1,-1,1,0,-2,0,-1,1,2,3,3,4,2,1,2,0,4,2,4,3,0,2,-3,1,-2,3,-1]

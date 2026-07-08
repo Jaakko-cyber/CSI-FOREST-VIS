@@ -1,0 +1,7 @@
+# Match Python BAUD_RATE in csi_vis.py
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=921600
+
+# Enable CSI in the WiFi driver. Symbol name differs by IDF version;
+# unknown ones are harmlessly ignored. Both default to 'y' in recent IDF.
+CONFIG_ESP_WIFI_CSI_ENABLED=y
+CONFIG_ESP32_WIFI_CSI_ENABLED=y
