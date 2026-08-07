@@ -34,10 +34,12 @@ cd esp/esp-idf
 ./export.ps1
 ```
 
-### Fix baud rate first (one-time per board)
+### Fix baud rate first (navigate to the right folder depending what you want to flash on the board)
 
 ```
 cd ..
+cd csi_full/transmitter
+-- or --
 cd csi_full/transmitter
 ```
 
@@ -72,9 +74,9 @@ idf.py build flash
 pip install pyserial matplotlib numpy
 ```
 
-### Step 1 — Verify data flow
+### Step 1 — Verify data flow (replace PORT with what ever com port your your USD-device is attached to ie. 'COM4')
 ```bash
-python python/csi_diag.py --port COM4
+python python/csi_diag.py --port PORT
 ```
 Healthy output includes lines like:
 ```
