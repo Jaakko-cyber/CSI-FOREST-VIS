@@ -37,6 +37,11 @@ cd esp/esp-idf
 ### Fix baud rate first (one-time per board)
 
 ```
+cd ..
+cd csi_full/transmitter
+```
+
+```
 idf.py menuconfig
 → Component config → ESP System Settings → UART console baud rate → 921600
 &
