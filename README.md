@@ -27,16 +27,20 @@ python/
 
 ## Build & flash
 
+```bash
+cd esp/esp-idf
+```
+```
+./export.ps1
+```
+
 ### Fix baud rate first (one-time per board)
 
 ```
 idf.py menuconfig
 → Component config → ESP System Settings → UART console baud rate → 921600
-```
-
-Or add to `sdkconfig.defaults`:
-```
-CONFIG_ESP_CONSOLE_UART_BAUDRATE=921600
+&
+→ Component config → WiFI → WiFi CSI (ENABLE THIS)
 ```
 
 ### Flash transmitter
